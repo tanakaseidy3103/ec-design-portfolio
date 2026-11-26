@@ -1,0 +1,327 @@
+/* =====================================================================
+   Figma キャプチャモード（html[data-figma="true"]、?figma=1 のときだけ）
+   デザインは変えず、キャプチャ時にズレやすい「動き」と「固定配置」だけを止める
+   ===================================================================== */
+
+html[data-figma] *,
+html[data-figma] *::before,
+html[data-figma] *::after {
+  transition: none !important;
+  animation: none !important;
+  scroll-behavior: auto !important;
+}
+
+/* sticky / fixed はキャプチャ時に途中へ重なるため、通常の流れに戻す */
+html[data-figma] .pf-header,
+html[data-figma] .item-tabs,
+html[data-figma] .gallery,
+html[data-figma] .mail-notes {
+  position: static !important;
+}
+
+html[data-figma] .pf-header {
+  backdrop-filter: none;
+  background: var(--kinari);
+}
+
+/* スマホの固定購入バーは、ページ末尾に置いた状態でレイヤー化 */
+html[data-figma] .sticky-buy {
+  position: static !important;
+}
+
+html[data-figma] .store {
+  padding-bottom: 0 !important;
+}
+
+html[data-figma] .toast {
+  display: none !important;
+}
+
+/* ===== アートボード（素材を原寸で並べるキャプチャ専用ページ） ===== */
+.artboards {
+  background: var(--bg-tint);
+  min-height: 100vh;
+  padding: 64px 48px 120px;
+}
+
+.artboards__head {
+  max-width: 1200px;
+  margin: 0 auto 56px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--kogecha);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.artboards__head h1 {
+  font-family: var(--font-mincho);
+  font-weight: 600;
+  font-size: 28px;
+  letter-spacing: 0.1em;
+  color: var(--kogecha);
+}
+
+.artboards__head p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.artboards__sets {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.artboards__sets a {
+  font-size: 13px;
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  text-decoration: none;
+  color: var(--ink-soft);
+  background: var(--kinari);
+}
+
+.artboards__sets a[aria-current='page'] {
+  background: var(--kogecha);
+  border-color: var(--kogecha);
+  color: var(--kinari);
+}
+
+.artboards__list {
+  display: grid;
+  justify-content: center;
+  gap: 96px;
+}
+
+.artboard {
+  margin: 0;
+}
+
+.artboard figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.artboard figcaption b {
+  font-family: var(--font-mincho);
+  font-weight: 600;
+  color: var(--kogecha);
+  letter-spacing: 0.06em;
+}
+
+.artboard figcaption i {
+  color: var(--kurumi);
+}
+
+.artboard__canvas {
+  box-shadow: 0 0 0 1px var(--line);
+  background: var(--kinari);
+  line-height: 0;
+}
+
+.artboard__canvas img,
+.artboard__canvas svg {
+  max-width: none;
+}
+
+/* ===== Figma キャプチャハブ ===== */
+.figma-hub table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  margin-bottom: 48px;
+}
+
+.figma-hub th,
+.figma-hub td {
+  text-align: left;
+  vertical-align: top;
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.figma-hub thead th {
+  font-family: var(--font-mincho);
+  font-weight: 600;
+  color: var(--benikaba);
+  border-bottom: 1px solid var(--kogecha);
+}
+
+.figma-hub tbody th {
+  font-family: var(--font-mincho);
+  font-weight: 600;
+  color: var(--kogecha);
+  white-space: nowrap;
+}
+
+.figma-hub code {
+  font-size: 12px;
+  word-break: break-all;
+  color: var(--ink-soft);
+}
+
+.figma-hub a {
+  color: var(--benitobi);
+}
+
+.figma-hub__wrap {
+  overflow-x: auto;
+}
+
+/* ===== デザインシステム（06） ===== */
+.ds-block {
+  margin-bottom: 96px;
+}
+
+.ds-block > h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  font-family: var(--font-mincho);
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--kogecha);
+  padding-bottom: 14px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--kogecha);
+}
+
+.ds-block > h2 i {
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--benikaba);
+}
+
+.ds-colors {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.ds-colors li {
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+.ds-colors span {
+  display: block;
+  height: 120px;
+  margin-bottom: 12px;
+  box-shadow: inset 0 0 0 1px rgba(74, 53, 44, 0.1);
+}
+
+.ds-colors strong {
+  display: block;
+  font-family: var(--font-mincho);
+  font-size: 16px;
+  color: var(--kogecha);
+}
+
+.ds-colors code {
+  color: var(--muted);
+}
+
+.ds-type {
+  border-top: 1px solid var(--line);
+}
+
+.ds-type > div {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.ds-type small {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.ds-type b {
+  font-family: var(--font-mincho);
+  color: var(--benikaba);
+  font-weight: 600;
+}
+
+.ds-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 24px 32px;
+}
+
+.ds-item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ds-item > small {
+  font-family: var(--font-en);
+  font-style: italic;
+  font-size: 14px;
+  color: var(--kurumi);
+}
+
+.ds-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px;
+  align-items: start;
+}
+
+.ds-spacing {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.ds-spacing li {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  font-size: 13px;
+}
+
+.ds-spacing span {
+  display: block;
+  height: 14px;
+  background: var(--haizakura);
+}
+
+@media (max-width: 860px) {
+  .ds-colors {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ds-type > div,
+  .ds-grid-2,
+  .ds-spacing li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .artboards {
+    padding-inline: 20px;
+  }
+}
+
+.ds-spacing span {
+  max-width: 100%;
+}
