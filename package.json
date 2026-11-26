@@ -1,0 +1,27 @@
+{
+  "name": "ec-design-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ECサイト運営・データ更新スタッフ応募用 デザインポートフォリオ（架空コスメブランド MIZUHA）",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 4173",
+    "assets": "node scripts/build-assets.mjs",
+    "screenshots": "node scripts/screenshots.mjs",
+    "figma:check": "node scripts/figma-check.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "puppeteer-core": "^23.10.0",
+    "typescript": "~5.6.3",
+    "vite": "^6.0.3"
+  }
+}
