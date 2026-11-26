@@ -1,0 +1,1237 @@
+/* =====================================================================
+   商品詳細ページ（モール型ECのショップを想定）v2
+   ブランドの世界観（生成り・明朝・細罫）を保ちつつ、
+   価格・割引・購入ボタンは紅鳶でひと目で分かる「売り場」の階層に。
+   ===================================================================== */
+.store {
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--ink);
+  background: var(--kinari);
+}
+
+.store-wrap {
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+/* ポートフォリオ案内バー */
+.demo-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 24px;
+  background: var(--kogecha);
+  color: var(--kinari);
+  font-size: 12px;
+}
+
+.demo-bar a {
+  color: var(--kinari);
+  text-decoration: none;
+  opacity: 0.8;
+  white-space: nowrap;
+}
+
+.demo-bar a:hover {
+  opacity: 1;
+}
+
+.demo-bar p {
+  text-align: center;
+  letter-spacing: 0.08em;
+}
+
+.demo-bar p span {
+  font-family: var(--font-en);
+  font-style: italic;
+  letter-spacing: 0.14em;
+  color: var(--haizakura);
+  margin-right: 6px;
+}
+
+.store-notice {
+  background: var(--benikaba);
+  color: var(--kinari);
+  text-align: center;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  padding: 9px 12px;
+}
+
+.store-notice span {
+  font-weight: 700;
+  white-space: nowrap;
+  border-bottom: 1px solid currentColor;
+}
+
+/* ヘッダー */
+.store-header {
+  border-bottom: 1px solid var(--line);
+}
+
+.store-header__inner {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  padding-block: 18px;
+}
+
+.store-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--kogecha);
+  flex: none;
+}
+
+.store-logo > span {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.store-logo__en {
+  font-family: var(--font-en);
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+}
+
+.store-logo__jp {
+  font-family: var(--font-mincho);
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  color: var(--kurumi);
+}
+
+.store-search {
+  flex: 1;
+  display: flex;
+  max-width: 500px;
+  border: 1px solid var(--kogecha);
+}
+
+.store-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  padding: 10px 14px;
+  outline: none;
+  background: transparent;
+}
+
+.store-search input::placeholder {
+  color: var(--muted);
+}
+
+.store-search button {
+  border: 0;
+  background: var(--kogecha);
+  color: var(--kinari);
+  padding: 0 22px;
+  letter-spacing: 0.12em;
+}
+
+.store-icons {
+  margin-left: auto;
+  display: flex;
+  gap: 6px;
+}
+
+.store-icons button {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 0;
+  background: transparent;
+  line-height: 1.1;
+  color: var(--kogecha);
+  padding: 2px 10px;
+}
+
+.store-icons small {
+  font-size: 10px;
+  margin-top: 4px;
+  letter-spacing: 0.06em;
+}
+
+.store-icons__badge {
+  position: absolute;
+  top: -5px;
+  right: 4px;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 9px;
+  background: var(--benitobi);
+  color: var(--kinari);
+  font-size: 11px;
+  line-height: 18px;
+  text-align: center;
+  padding-inline: 4px;
+}
+
+.store-nav {
+  border-top: 1px solid var(--line);
+}
+
+.store-nav .store-wrap {
+  display: flex;
+  justify-content: center;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.store-nav .store-wrap::-webkit-scrollbar {
+  display: none;
+}
+
+.store-nav a {
+  flex: none;
+  padding: 13px 20px;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  color: var(--ink-soft);
+}
+
+.store-nav a.is-sale {
+  color: var(--benitobi);
+  font-weight: 700;
+}
+
+.store-nav a:hover {
+  color: var(--kogecha);
+  background: var(--neri);
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 16px 0;
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.breadcrumb li:not(:last-child)::after {
+  content: '/';
+  margin-inline: 10px;
+  opacity: 0.6;
+}
+
+/* 商品メイン */
+.item {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+  padding-bottom: 64px;
+}
+
+.gallery {
+  position: sticky;
+  top: 16px;
+}
+
+.gallery__main {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  touch-action: pan-y;
+  background: var(--neri);
+}
+
+.gallery__main > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.gallery__nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(74, 53, 44, 0.25);
+  border-radius: 50%;
+  background: rgba(250, 246, 239, 0.85);
+  color: var(--kogecha);
+  font-size: 24px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  padding-bottom: 3px;
+  transition: background 0.2s;
+}
+
+.gallery__nav:hover {
+  background: var(--kinari);
+}
+
+.gallery__nav--prev {
+  left: 14px;
+}
+
+.gallery__nav--next {
+  right: 14px;
+}
+
+.gallery__count {
+  position: absolute;
+  right: 16px;
+  bottom: 14px;
+  font-family: var(--font-en);
+  font-style: italic;
+  color: var(--kogecha);
+  font-size: 15px;
+  letter-spacing: 0.1em;
+}
+
+.gallery__thumbs {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.gallery__thumbs button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: var(--neri);
+  opacity: 0.55;
+  box-shadow: 0 0 0 1px var(--line);
+  transition: opacity 0.2s;
+}
+
+.gallery__thumbs button:hover {
+  opacity: 0.85;
+}
+
+.gallery__thumbs button[aria-current='true'] {
+  opacity: 1;
+  box-shadow: 0 0 0 1.5px var(--kogecha);
+}
+
+/* 商品情報 */
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 14px;
+}
+
+.badge {
+  font-size: 12px;
+  padding: 3px 10px;
+  line-height: 1.6;
+  letter-spacing: 0.06em;
+}
+
+.badge--red {
+  background: var(--benitobi);
+  color: var(--kinari);
+  font-weight: 700;
+}
+
+.badge--navy {
+  background: var(--kogecha);
+  color: var(--kinari);
+}
+
+.badge--yellow {
+  border: 1px solid var(--benikaba);
+  color: var(--benitobi);
+  font-weight: 700;
+}
+
+.badge--outline {
+  border: 1px solid var(--kurumi);
+  color: var(--ink-soft);
+}
+
+.item-info__name {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.7;
+  color: var(--kogecha);
+  margin-bottom: 10px;
+}
+
+.item-info__catch {
+  font-family: var(--font-mincho);
+  color: var(--benikaba);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  margin-bottom: 10px;
+}
+
+.item-info__rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  background: none;
+  padding: 0;
+  font-size: 13px;
+  color: var(--ink-soft);
+  margin-bottom: 20px;
+}
+
+.item-info__rating span {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.item-info__rating b {
+  color: var(--kogecha);
+}
+
+.stars {
+  position: relative;
+  display: inline-block;
+  line-height: 1;
+  letter-spacing: 1px;
+}
+
+.stars__bg {
+  color: var(--line);
+}
+
+.stars__fg {
+  position: absolute;
+  inset: 0 auto 0 0;
+  overflow: hidden;
+  white-space: nowrap;
+  color: #c08f5a;
+}
+
+/* 価格 */
+.price-box {
+  border-top: 1px solid var(--kogecha);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 18px;
+}
+
+.price-box__timer {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px;
+  margin-top: 16px;
+  background: var(--benitobi);
+  color: var(--kinari);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  padding: 7px 14px;
+}
+
+.price-box__timer b {
+  /* タイマーは可読性優先：ライニング数字のゴシック */
+  font-family: var(--font-jp);
+  font-size: 17px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  margin-inline: 4px;
+  line-height: 1;
+}
+
+.price-box__hms {
+  font-variant-numeric: tabular-nums;
+  margin-left: 8px !important;
+}
+
+.price-box__regular {
+  padding: 16px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.price-box__price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+  color: var(--price);
+}
+
+.price-box__off {
+  align-self: center;
+  border: 1px solid var(--benitobi);
+  color: var(--benitobi);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 2px 8px;
+  margin-right: 4px;
+}
+
+.price-box__price strong {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+
+.price-box__yen {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.price-box__tax {
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.price-box__point {
+  margin: 10px 0 16px;
+  padding: 10px 14px;
+  background: var(--neri);
+  font-size: 13px;
+}
+
+.price-box__point span {
+  background: var(--benikaba);
+  color: var(--kinari);
+  font-size: 12px;
+  padding: 1px 7px;
+  margin-right: 8px;
+}
+
+.price-box__point b {
+  color: var(--benitobi);
+  font-size: 15px;
+}
+
+.coupon-strip {
+  display: block;
+  margin-bottom: 22px;
+  box-shadow: 0 0 0 1px var(--line);
+}
+
+/* バリエーション */
+.variations {
+  border: 0;
+  padding: 0;
+  margin: 0 0 18px;
+  display: grid;
+  gap: 8px;
+}
+
+.variations legend {
+  font-family: var(--font-mincho);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  margin-bottom: 10px;
+  padding: 0;
+}
+
+.variations label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--line);
+  padding: 12px 16px;
+  cursor: pointer;
+  background: var(--kinari);
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.variations label:hover {
+  border-color: var(--kurumi);
+}
+
+.variations label.is-checked {
+  border-color: var(--benitobi);
+  box-shadow: inset 0 0 0 1px var(--benitobi);
+  background: #fbf2ee;
+}
+
+.variations input {
+  accent-color: var(--benitobi);
+  width: 17px;
+  height: 17px;
+  margin: 0;
+}
+
+.variations__label {
+  flex: 1;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.variations__label small {
+  display: block;
+  font-weight: 400;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.variations__price {
+  font-weight: 700;
+  color: var(--price);
+  white-space: nowrap;
+}
+
+/* 数量 */
+.qty {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-bottom: 20px;
+}
+
+.qty > span {
+  font-family: var(--font-mincho);
+  font-weight: 600;
+}
+
+.qty__stepper {
+  display: flex;
+  border: 1px solid var(--line);
+  background: var(--kinari);
+}
+
+.qty__stepper button {
+  width: 42px;
+  border: 0;
+  background: var(--neri);
+  font-size: 17px;
+}
+
+.qty__stepper input {
+  width: 54px;
+  border: 0;
+  text-align: center;
+  padding: 9px 0;
+  background: transparent;
+  -moz-appearance: textfield;
+}
+
+.qty__stepper input::-webkit-inner-spin-button,
+.qty__stepper input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+.qty small {
+  color: var(--ink-soft);
+}
+
+/* 購入ボタン */
+.buy {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.buy__cart {
+  min-height: 62px;
+  border: 0;
+  background: var(--benitobi);
+  color: var(--kinari);
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.buy__cart:hover {
+  background: #843d35;
+}
+
+.buy__cart:active {
+  transform: translateY(1px);
+}
+
+.buy__fav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  border: 1px solid var(--kogecha);
+  background: transparent;
+  letter-spacing: 0.08em;
+}
+
+.buy__fav svg {
+  width: 18px;
+  height: 18px;
+}
+
+.buy__fav.is-on {
+  color: var(--benitobi);
+  border-color: var(--benitobi);
+  background: #fbf2ee;
+}
+
+.buy__fav.is-on svg {
+  fill: currentColor;
+}
+
+.ship {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 13px;
+  border-top: 1px solid var(--line);
+}
+
+.ship li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.ship b {
+  display: inline-block;
+  width: 6em;
+  font-family: var(--font-mincho);
+  font-weight: 600;
+  color: var(--benikaba);
+}
+
+/* タブ */
+.item-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  background: var(--kinari);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--kogecha);
+  margin-bottom: 56px;
+}
+
+.item-tabs button {
+  border: 0;
+  background: transparent;
+  padding: 15px 4px;
+  font-family: var(--font-mincho);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.item-tabs button + button {
+  border-left: 1px solid var(--line);
+}
+
+.item-tabs button:hover {
+  color: var(--benikaba);
+  background: var(--neri);
+}
+
+/* 商品説明 */
+.desc {
+  max-width: 760px;
+  margin: 0 auto 72px;
+}
+
+.desc-hero {
+  position: relative;
+  text-align: center;
+  padding: 64px 72px 0;
+  background: var(--neri);
+  border-radius: 380px 380px 0 0;
+  overflow: hidden;
+}
+
+.desc-hero__vert {
+  position: absolute;
+  top: 120px;
+  left: 30px;
+  writing-mode: vertical-rl;
+  font-family: var(--font-mincho);
+  font-size: 15px;
+  letter-spacing: 0.3em;
+  color: var(--kurumi);
+}
+
+.desc-hero__en {
+  font-family: var(--font-en);
+  font-style: italic;
+  font-size: 18px;
+  letter-spacing: 0.2em;
+  color: var(--benikaba);
+  margin-bottom: 14px;
+}
+
+.desc-hero h2 {
+  font-family: var(--font-mincho);
+  font-size: clamp(27px, 4vw, 38px);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--kogecha);
+  line-height: 1.6;
+  margin-bottom: 22px;
+}
+
+.desc-hero p {
+  color: var(--ink-soft);
+  font-size: 14.5px;
+  line-height: 2.2;
+}
+
+.desc-hero img {
+  width: 86%;
+  margin: 20px auto 0;
+}
+
+.desc-hero sup,
+.desc sup {
+  font-size: 0.6em;
+}
+
+.worries {
+  margin: 56px 0;
+  text-align: center;
+}
+
+.worries h3 {
+  font-family: var(--font-mincho);
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--kogecha);
+  margin-bottom: 22px;
+}
+
+.worries ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto 28px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  text-align: left;
+  border-top: 1px solid var(--line);
+}
+
+.worries li {
+  padding: 14px 14px 14px 36px;
+  position: relative;
+  border-bottom: 1px solid var(--line);
+}
+
+.worries li:nth-child(odd) {
+  border-right: 1px solid var(--line);
+}
+
+.worries li::before {
+  content: '';
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  background: var(--benikaba);
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.worries__answer {
+  font-family: var(--font-mincho);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.worries__answer strong {
+  color: var(--benitobi);
+}
+
+.desc-img {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.desc-note {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.store-h2 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--font-mincho);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--kogecha);
+  margin-bottom: 24px;
+  line-height: 1.4;
+}
+
+.store-h2::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  border-top: 1px solid var(--kogecha);
+}
+
+.spec-table th,
+.spec-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 14px 16px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.spec-table th {
+  width: 9em;
+  font-family: var(--font-mincho);
+  font-weight: 600;
+  color: var(--benikaba);
+  white-space: nowrap;
+  background: var(--neri);
+}
+
+/* レビュー */
+.review-summary {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+  background: var(--neri);
+  padding: 28px;
+  margin-bottom: 8px;
+}
+
+.review-summary__score {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.review-summary__score b {
+  font-family: var(--font-en);
+  font-size: 56px;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--kogecha);
+}
+
+.review-summary__score span:last-child {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.review-summary__bars {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.review-summary__bars li {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) 40px;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.bar {
+  height: 6px;
+  background: var(--kinari);
+  overflow: hidden;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: var(--benikaba);
+}
+
+.reviews {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px;
+}
+
+.reviews li {
+  border-bottom: 1px solid var(--line);
+  padding: 22px 0;
+}
+
+.reviews__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  margin-bottom: 6px;
+}
+
+.reviews__head strong {
+  font-family: var(--font-mincho);
+  font-weight: 600;
+}
+
+.reviews small {
+  color: var(--muted);
+}
+
+/* 関連商品 */
+.related {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.related img {
+  margin-bottom: 10px;
+}
+
+.related p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.related__price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 8px;
+  margin-top: 6px;
+}
+
+.related__price s {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.related__price strong {
+  color: var(--price);
+  font-size: 16px;
+}
+
+.related__price span {
+  color: var(--benitobi);
+  border: 1px solid var(--benitobi);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 0 5px;
+}
+
+.store-notes .pager {
+  padding-bottom: 0;
+}
+
+/* スマホ用固定購入バー */
+.sticky-buy {
+  display: none;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 32px;
+  transform: translate(-50%, 20px);
+  background: var(--kogecha);
+  color: var(--kinari);
+  padding: 13px 24px;
+  font-size: 14px;
+  letter-spacing: 0.06em;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s, transform 0.25s;
+  z-index: 100;
+  white-space: nowrap;
+  max-width: calc(100vw - 32px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.toast.is-show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* ===== レスポンシブ ===== */
+@media (max-width: 860px) {
+  .store-wrap {
+    padding-inline: 16px;
+  }
+  .demo-bar {
+    padding-inline: 16px;
+  }
+  .demo-bar__next {
+    display: none;
+  }
+  .store-header__inner {
+    flex-wrap: wrap;
+    gap: 12px 16px;
+    padding-block: 12px;
+  }
+  .store-logo img {
+    width: 34px;
+    height: 34px;
+  }
+  .store-logo__en {
+    font-size: 22px;
+  }
+  .store-search {
+    order: 3;
+    flex: 1 1 100%;
+    max-width: none;
+  }
+  .store-nav .store-wrap {
+    justify-content: flex-start;
+  }
+  .item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  .gallery {
+    position: static;
+    margin-inline: -16px;
+  }
+  .gallery__thumbs {
+    display: flex;
+    overflow-x: auto;
+    padding-inline: 16px;
+    scrollbar-width: none;
+  }
+  .gallery__thumbs::-webkit-scrollbar {
+    display: none;
+  }
+  .gallery__thumbs li {
+    flex: 0 0 64px;
+  }
+  .gallery__nav {
+    width: 38px;
+    height: 38px;
+  }
+  .item-info__name {
+    font-size: 16px;
+  }
+  .sticky-buy {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 60;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+    background: rgba(250, 246, 239, 0.97);
+    border-top: 1px solid var(--line);
+  }
+  .sticky-buy > div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 6px;
+    line-height: 1.3;
+    min-width: 0;
+  }
+  .sticky-buy strong {
+    color: var(--price);
+    font-size: 21px;
+    font-weight: 700;
+  }
+  .sticky-buy small {
+    flex-basis: 100%;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .sticky-buy__off {
+    border: 1px solid var(--benitobi);
+    color: var(--benitobi);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 0 5px;
+  }
+  .sticky-buy button {
+    margin-left: auto;
+    flex: 0 0 52%;
+    min-height: 50px;
+    border: 0;
+    background: var(--benitobi);
+    color: var(--kinari);
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.12em;
+  }
+  .store {
+    padding-bottom: 76px;
+  }
+  .toast {
+    bottom: 92px;
+  }
+  .worries ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .worries li:nth-child(odd) {
+    border-right: 0;
+  }
+  .review-summary {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 22px;
+  }
+  .related {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .related li:nth-child(3) {
+    display: none;
+  }
+  .spec-table th {
+    width: 6.5em;
+    white-space: normal;
+  }
+  .spec-table th,
+  .spec-table td {
+    padding: 12px 10px;
+  }
+  .desc-hero {
+    padding: 48px 20px 0;
+    border-radius: 200px 200px 0 0;
+  }
+  .desc-hero__vert {
+    display: none;
+  }
+  .desc-hero p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 420px) {
+  .demo-bar p {
+    font-size: 11px;
+  }
+  .store-notice {
+    font-size: 12px;
+  }
+  .price-box__price strong {
+    font-size: 36px;
+  }
+  .store-nav a {
+    padding: 12px 14px;
+  }
+}

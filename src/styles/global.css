@@ -1,0 +1,243 @@
+/* =====================================================================
+   MIZUHA Portfolio — デザイントークン v2 "Japanese Beauty Editorial"
+   色は日本の伝統色の近似値。役割ごとに名前を付けて管理しています。
+   ===================================================================== */
+:root {
+  /* 伝統色 */
+  --kinari: #faf6ef; /* 生成り：紙面 */
+  --neri: #f1e8da; /* 練色：面・アーチ */
+  --sand: #e4d5c1; /* 砂色：罫線 */
+  --haizakura: #ebd3ca; /* 灰桜：やわらかな面 */
+  --benikaba: #b4675e; /* 紅樺：ブランドの主役 */
+  --benitobi: #9a4a41; /* 紅鳶：価格・セール */
+  --kurumi: #a07d68; /* 胡桃色：補助テキスト */
+  --kogecha: #4a352c; /* 焦茶：見出し・本文 */
+
+  /* 役割 */
+  --bg: var(--kinari);
+  --bg-tint: #f4ede2;
+  --ink: #4a352c;
+  --ink-soft: #6e5a4f;
+  --muted: #8d7666;
+  --line: #e2d5c4;
+  --accent: var(--benikaba);
+  --price: var(--benitobi);
+
+  --font-mincho: 'Shippori Mincho', 'Noto Serif JP', 'Yu Mincho', 'YuMincho', 'Hiragino Mincho ProN', serif;
+  --font-jp: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'YuGothic', Meiryo, sans-serif;
+  --font-en: 'Cormorant Garamond', Garamond, 'Hoefler Text', Baskerville, serif;
+
+  --radius: 2px;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 96px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-jp);
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--ink);
+  background: var(--bg);
+  overflow-x: hidden;
+  font-feature-settings: 'palt';
+  letter-spacing: 0.02em;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+i {
+  font-family: var(--font-en);
+}
+
+::selection {
+  background: var(--haizakura);
+}
+
+:focus-visible {
+  outline: 2px solid var(--benikaba);
+  outline-offset: 3px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1180px;
+  margin-inline: auto;
+  padding-inline: 32px;
+}
+
+.section {
+  padding-block: 120px;
+}
+
+.section--tint {
+  background: var(--bg-tint);
+}
+
+/* 見出し：英字のイタリック（柱）＋明朝 */
+.sec-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: var(--font-mincho);
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 600;
+  color: var(--kogecha);
+  line-height: 1.5;
+  letter-spacing: 0.08em;
+  margin-bottom: 64px;
+}
+
+.sec-title span {
+  font-family: var(--font-en);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: 0.2em;
+  color: var(--benikaba);
+  margin-bottom: 4px;
+}
+
+.sec-title span::after {
+  content: '';
+  display: block;
+  width: 1px;
+  height: 28px;
+  margin: 10px auto 6px;
+  background: var(--kurumi);
+  opacity: 0.6;
+}
+
+.sec-title--left {
+  align-items: flex-start;
+  margin-bottom: 28px;
+}
+
+.sec-title--left span::after {
+  display: none;
+}
+
+/* ボタン：角を立てた誌面らしい矩形。主ボタンは焦茶、矢印は細線 */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 54px;
+  padding: 0 30px;
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  border: 1px solid var(--kogecha);
+  border-radius: var(--radius);
+  transition: background 0.25s, color 0.25s;
+}
+
+.btn::after {
+  content: '';
+  width: 28px;
+  height: 7px;
+  border-bottom: 1px solid currentColor;
+  border-right: 1px solid currentColor;
+  transform: skewX(45deg) translateY(-3px);
+  transition: width 0.25s;
+}
+
+.btn:hover::after {
+  width: 38px;
+}
+
+.btn--primary {
+  background: var(--kogecha);
+  color: var(--kinari);
+}
+
+.btn--primary:hover {
+  background: #3a2921;
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--kogecha);
+}
+
+.btn--ghost:hover {
+  background: var(--neri);
+}
+
+/* タグ：細い罫で囲む */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  font-size: 13px;
+  line-height: 1;
+  padding: 9px 14px;
+  border: 1px solid var(--line);
+  background: var(--kinari);
+  color: var(--ink-soft);
+}
+
+.pc-only {
+  display: inline;
+}
+
+@media (max-width: 640px) {
+  body {
+    font-size: 14px;
+  }
+  .container {
+    padding-inline: 20px;
+  }
+  .section {
+    padding-block: 80px;
+  }
+  .sec-title {
+    margin-bottom: 44px;
+  }
+  .pc-only {
+    display: none;
+  }
+}
