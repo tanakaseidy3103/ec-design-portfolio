@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+<g transform="translate(0 0)">
+  <rect width="64" height="64" rx="8.96" fill="#B4675E"/>
+  <rect x="4.48" y="4.48" width="55.04" height="55.04" rx="6.4" fill="none" stroke="#FAF6EF" stroke-width="1.6" opacity=".7"/>
+  <text x="32" y="29.44" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-weight="700" font-size="23.04" fill="#FAF6EF" text-anchor="middle">瑞</text>
+  <text x="32" y="53.76" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-weight="700" font-size="23.04" fill="#FAF6EF" text-anchor="middle">葉</text>
+</g></svg>

@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="朝と夜、三つのステップ 使い方">
+<title>朝と夜、三つのステップ 使い方</title>
+
+<defs>
+  <linearGradient id="glassBlush" x1="0" x2="1">
+    <stop offset="0" stop-color="#d9b3a8"/><stop offset=".18" stop-color="#f3e2dc"/>
+    <stop offset=".34" stop-color="#fbf1ed"/><stop offset=".62" stop-color="#ecd3cb"/>
+    <stop offset="1" stop-color="#c99a8e"/>
+  </linearGradient>
+  <linearGradient id="liquidRose" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#e7bfb3" stop-opacity=".55"/><stop offset="1" stop-color="#c48577" stop-opacity=".8"/>
+  </linearGradient>
+  <linearGradient id="frostIvory" x1="0" x2="1">
+    <stop offset="0" stop-color="#ddd2c4"/><stop offset=".2" stop-color="#f6f1ea"/>
+    <stop offset=".38" stop-color="#fdfbf7"/><stop offset=".7" stop-color="#eee6db"/>
+    <stop offset="1" stop-color="#cfc1af"/>
+  </linearGradient>
+  <linearGradient id="matteCocoa" x1="0" x2="1">
+    <stop offset="0" stop-color="#3f2c24"/><stop offset=".3" stop-color="#6e5246"/>
+    <stop offset=".45" stop-color="#7d6052"/><stop offset="1" stop-color="#36261f"/>
+  </linearGradient>
+  <linearGradient id="matteRose" x1="0" x2="1">
+    <stop offset="0" stop-color="#8f4c44"/><stop offset=".3" stop-color="#bf7c72"/>
+    <stop offset=".46" stop-color="#c98a80"/><stop offset="1" stop-color="#7e4039"/>
+  </linearGradient>
+  <linearGradient id="roseTop" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0" stop-color="#d49a90"/><stop offset="1" stop-color="#b06a60"/>
+  </linearGradient>
+  <linearGradient id="ceramic" x1="0" x2="1">
+    <stop offset="0" stop-color="#ded3c5"/><stop offset=".22" stop-color="#f8f4ee"/>
+    <stop offset=".42" stop-color="#fffdfa"/><stop offset=".75" stop-color="#efe7dc"/>
+    <stop offset="1" stop-color="#cdbfad"/>
+  </linearGradient>
+  <linearGradient id="wall" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#f6efe4"/><stop offset="1" stop-color="#eee3d3"/>
+  </linearGradient>
+  <linearGradient id="table" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#e6d8c5"/><stop offset="1" stop-color="#f2e9dc"/>
+  </linearGradient>
+  <linearGradient id="archFill" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#f3eadc"/><stop offset="1" stop-color="#e9dcc9"/>
+  </linearGradient>
+  <linearGradient id="swatchRose" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0" stop-color="#f1d6cd"/><stop offset="1" stop-color="#d59c8f"/>
+  </linearGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+  <filter id="softer" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <filter id="hl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2"/></filter>
+  <!-- 紙の質感（ノイズ） -->
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 .29  0 0 0 0 .21  0 0 0 0 .17  0 0 0 .55 0"/>
+  </filter>
+</defs>
+
+  <rect width="1200" height="1200" fill="#FAF6EF"/>
+  <text style="font-variant-numeric:lining-nums" x="80" y="98" font-family="'Cormorant Garamond','Garamond','Hoefler Text','Baskerville',serif" font-size="13" font-weight="400" fill="#A07D68" text-anchor="start" letter-spacing="3" font-style="italic" >How to use</text>
+  <text style="font-variant-numeric:lining-nums" x="76" y="172" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-size="56" font-weight="600" fill="#4A352C" text-anchor="start" letter-spacing="2" >朝と夜、三つのステップ。</text>
+  <text style="font-variant-numeric:lining-nums" x="80" y="226" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="23" font-weight="400" fill="#A07D68" text-anchor="start" letter-spacing="0" >洗顔後、化粧水のあとにお使いください。</text>
+  
+  <path d="M80 710 L80 450 A160 160 0 0 1 400 450 L400 710 Z" fill="url(#archFill)" />
+  <rect x="80" y="640" width="320" height="70" fill="url(#table)"/>
+  
+<ellipse cx="240" cy="660" rx="73.16" ry="8.260000000000002" fill="#4A352C" opacity="0.175" filter="url(#soft)"/>
+<ellipse cx="240" cy="660" rx="54.28" ry="3.54" fill="#4A352C" opacity="0.35" filter="url(#hl)"/>
+<g transform="translate(184 368) scale(0.62)">
+  <path d="M64 108 C64 132 14 134 14 168 L14 452 Q14 476 38 476 L142 476 Q166 476 166 452 L166 168 C166 134 116 132 116 108 Z" fill="url(#frostIvory)"/>
+  <!-- 直接印刷の文字（シルク印刷風） -->
+  
+<g transform="translate(80 222)">
+  <rect width="20" height="20" rx="2.8000000000000003" fill="#B4675E"/>
+  <rect x="1.4000000000000001" y="1.4000000000000001" width="17.2" height="17.2" rx="2" fill="none" stroke="#FAF6EF" stroke-width="0.5" opacity=".7"/>
+  <text style="font-variant-numeric:lining-nums" x="10" y="9.200000000000001" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-weight="700" font-size="7.199999999999999" fill="#FAF6EF" text-anchor="middle">瑞</text>
+  <text style="font-variant-numeric:lining-nums" x="10" y="16.8" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-weight="700" font-size="7.199999999999999" fill="#FAF6EF" text-anchor="middle">葉</text>
+</g>
+  <text style="font-variant-numeric:lining-nums" x="90" y="280" font-family="'Cormorant Garamond','Garamond','Hoefler Text','Baskerville',serif" font-size="20" font-weight="600" fill="#4A352C" text-anchor="middle" letter-spacing="6.5" dx="3.2">MIZUHA</text>
+  <line x1="66" y1="293" x2="114" y2="293" stroke="#B4675E" stroke-width="0.8" opacity="0.9"/>
+  <text style="font-variant-numeric:lining-nums" x="90" y="314" font-family="'Cormorant Garamond','Garamond','Hoefler Text','Baskerville',serif" font-size="11.5" font-weight="400" fill="#A07D68" text-anchor="middle" letter-spacing="0" font-style="italic" >Moist Lotion</text>
+  <text style="font-variant-numeric:lining-nums" x="90" y="334" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-size="8.5" font-weight="400" fill="#A07D68" text-anchor="middle" letter-spacing="0" >モイスト ローション</text>
+  <text style="font-variant-numeric:lining-nums" x="90" y="444" font-family="'Cormorant Garamond','Garamond','Hoefler Text','Baskerville',serif" font-size="9" font-weight="400" fill="#A07D68" text-anchor="middle" letter-spacing="1" >150 mL</text>
+  <path d="M26 176 C24 260 24 380 28 456" stroke="#fff" stroke-width="9" stroke-linecap="round" fill="none" opacity=".85" filter="url(#hl)"/>
+  <path d="M156 180 C158 280 158 380 155 452" stroke="#fff" stroke-width="2.5" fill="none" opacity=".4"/>
+  <!-- マットなローズのキャップ -->
+  <rect x="58" y="96" width="64" height="16" fill="url(#frostIvory)"/>
+  <rect x="50" y="2" width="80" height="98" rx="6" fill="url(#matteRose)"/>
+  <rect x="50" y="2" width="80" height="6" rx="3" fill="#fff" opacity=".18"/>
+  <rect x="50" y="92" width="80" height="8" fill="#000" opacity=".15"/>
+</g>
+<g transform="translate(300 700) rotate(6) scale(0.5)">
+  <path d="M0 0 C30 -60 70 -120 140 -170" fill="none" stroke="#A07D68" stroke-width="1.3" stroke-linecap="round"/>
+  <g transform="translate(36 -58) rotate(-40) scale(0.55)" fill="none" stroke="#A07D68" stroke-width="2.3636363636363633" stroke-linecap="round">
+    <path d="M0 -6 C2 30 8 70 18 120"/><path d="M0 -6 C-8 2 -40 -4 -46 -38 C-52 -74 -22 -94 0 -90 C22 -94 52 -74 46 -38 C40 -4 8 2 0 -6 Z"/><path d="M0 -6 L-34.6 -27.0 M0 -6 L-20.0 -42.4 M0 -6 L0.0 -48.0 M0 -6 L20.0 -42.4 M0 -6 L34.6 -27.0" opacity=".7"/>
+    <g fill="#A07D68" stroke="none" opacity=".35"><circle cx="-41.3" cy="-28.3" r="2.2"/><circle cx="-43.6" cy="-50.0" r="2.2"/><circle cx="-36.0" cy="-70.4" r="2.2"/><circle cx="-20.3" cy="-84.8" r="2.2"/><circle cx="0.0" cy="-90.0" r="2.2"/><circle cx="20.3" cy="-84.8" r="2.2"/><circle cx="36.0" cy="-70.4" r="2.2"/><circle cx="43.6" cy="-50.0" r="2.2"/><circle cx="41.3" cy="-28.3" r="2.2"/></g>
+  </g><g transform="translate(78 -112) rotate(10) scale(0.7)" fill="none" stroke="#A07D68" stroke-width="1.8571428571428574" stroke-linecap="round">
+    <path d="M0 -6 C2 30 8 70 18 120"/><path d="M0 -6 C-8 2 -40 -4 -46 -38 C-52 -74 -22 -94 0 -90 C22 -94 52 -74 46 -38 C40 -4 8 2 0 -6 Z"/><path d="M0 -6 L-34.6 -27.0 M0 -6 L-20.0 -42.4 M0 -6 L0.0 -48.0 M0 -6 L20.0 -42.4 M0 -6 L34.6 -27.0" opacity=".7"/>
+    <g fill="#A07D68" stroke="none" opacity=".35"><circle cx="-41.3" cy="-28.3" r="2.2"/><circle cx="-43.6" cy="-50.0" r="2.2"/><circle cx="-36.0" cy="-70.4" r="2.2"/><circle cx="-20.3" cy="-84.8" r="2.2"/><circle cx="0.0" cy="-90.0" r="2.2"/><circle cx="20.3" cy="-84.8" r="2.2"/><circle cx="36.0" cy="-70.4" r="2.2"/><circle cx="43.6" cy="-50.0" r="2.2"/><circle cx="41.3" cy="-28.3" r="2.2"/></g>
+  </g><g transform="translate(132 -160) rotate(50) scale(0.6)" fill="none" stroke="#A07D68" stroke-width="2.166666666666667" stroke-linecap="round">
+    <path d="M0 -6 C2 30 8 70 18 120"/><path d="M0 -6 C-8 2 -40 -4 -46 -38 C-52 -74 -22 -94 0 -90 C22 -94 52 -74 46 -38 C40 -4 8 2 0 -6 Z"/><path d="M0 -6 L-34.6 -27.0 M0 -6 L-20.0 -42.4 M0 -6 L0.0 -48.0 M0 -6 L20.0 -42.4 M0 -6 L34.6 -27.0" opacity=".7"/>
+    <g fill="#A07D68" stroke="none" opacity=".35"><circle cx="-41.3" cy="-28.3" r="2.2"/><circle cx="-43.6" cy="-50.0" r="2.2"/><circle cx="-36.0" cy="-70.4" r="2.2"/><circle cx="-20.3" cy="-84.8" r="2.2"/><circle cx="0.0" cy="-90.0" r="2.2"/><circle cx="20.3" cy="-84.8" r="2.2"/><circle cx="36.0" cy="-70.4" r="2.2"/><circle cx="43.6" cy="-50.0" r="2.2"/><circle cx="41.3" cy="-28.3" r="2.2"/></g>
+  </g><g transform="translate(18 -20) rotate(-80) scale(0.45)" fill="none" stroke="#A07D68" stroke-width="2.888888888888889" stroke-linecap="round">
+    <path d="M0 -6 C2 30 8 70 18 120"/><path d="M0 -6 C-8 2 -40 -4 -46 -38 C-52 -74 -22 -94 0 -90 C22 -94 52 -74 46 -38 C40 -4 8 2 0 -6 Z"/><path d="M0 -6 L-34.6 -27.0 M0 -6 L-20.0 -42.4 M0 -6 L0.0 -48.0 M0 -6 L20.0 -42.4 M0 -6 L34.6 -27.0" opacity=".7"/>
+    <g fill="#A07D68" stroke="none" opacity=".35"><circle cx="-41.3" cy="-28.3" r="2.2"/><circle cx="-43.6" cy="-50.0" r="2.2"/><circle cx="-36.0" cy="-70.4" r="2.2"/><circle cx="-20.3" cy="-84.8" r="2.2"/><circle cx="0.0" cy="-90.0" r="2.2"/><circle cx="20.3" cy="-84.8" r="2.2"/><circle cx="36.0" cy="-70.4" r="2.2"/><circle cx="43.6" cy="-50.0" r="2.2"/><circle cx="41.3" cy="-28.3" r="2.2"/></g>
+  </g>
+</g>
+  <text style="font-variant-numeric:lining-nums" x="86" y="790" font-family="'Cormorant Garamond','Garamond','Hoefler Text','Baskerville',serif" font-size="104" font-weight="500" fill="#B4675E" text-anchor="start" letter-spacing="0" >1</text>
+  <text style="font-variant-numeric:lining-nums" x="156" y="768" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-size="27" font-weight="600" fill="#4A352C" text-anchor="start" letter-spacing="0" >化粧水でととのえる</text>
+  <text style="font-variant-numeric:lining-nums" x="158" y="812" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="21" font-weight="400" fill="#4A352C" text-anchor="start" letter-spacing="0" >洗顔後、化粧水で</text><text style="font-variant-numeric:lining-nums" x="158" y="846" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="21" font-weight="400" fill="#4A352C" text-anchor="start" letter-spacing="0" >肌をととのえます。</text>
+  
+  <path d="M440 710 L440 450 A160 160 0 0 1 760 450 L760 710 Z" fill="url(#archFill)" />
+  <rect x="440" y="640" width="320" height="70" fill="url(#table)"/>
+  <g transform="rotate(-14 600 460)">
+<g transform="translate(548 330) scale(0.5)">
+  <!-- ガラスボトル（なで肩） -->
+  <path d="M78 140 C78 160 34 162 26 190 L26 410 Q26 436 52 436 L148 436 Q174 436 174 410 L174 190 C166 162 122 160 122 140 Z" fill="url(#glassBlush)"/>
+  <path d="M32 216 Q100 206 168 216 L168 408 Q168 428 148 428 L52 428 Q32 428 32 408 Z" fill="url(#liquidRose)"/>
+  <path d="M32 216 Q100 206 168 216" fill="none" stroke="#fff" stroke-width="1.5" opacity=".5"/>
+  <!-- スポイトのガラス管 -->
+  <rect x="94" y="136" width="12" height="270" rx="6" fill="#fff" opacity=".28"/>
+  <rect x="97" y="140" width="3" height="262" rx="1.5" fill="#fff" opacity=".5"/>
+  <!-- ラベル（紙） -->
+  <rect x="46" y="246" width="108" height="132" fill="#FAF6EF" opacity=".96"/>
+  
+<g transform="translate(91 258)">
+  <rect width="18" height="18" rx="2.5200000000000005" fill="#B4675E"/>
+  <rect x="1.2600000000000002" y="1.2600000000000002" width="15.48" height="15.48" rx="1.8" fill="none" stroke="#FAF6EF" stroke-width="0.45" opacity=".7"/>
+  <text style="font-variant-numeric:lining-nums" x="9" y="8.280000000000001" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-weight="700" font-size="6.4799999999999995" fill="#FAF6EF" text-anchor="middle">瑞</text>
+  <text style="font-variant-numeric:lining-nums" x="9" y="15.12" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-weight="700" font-size="6.4799999999999995" fill="#FAF6EF" text-anchor="middle">葉</text>
+</g>
+  <text style="font-variant-numeric:lining-nums" x="100" y="304" font-family="'Cormorant Garamond','Garamond','Hoefler Text','Baskerville',serif" font-size="17" font-weight="600" fill="#4A352C" text-anchor="middle" letter-spacing="5.5" dx="2.7">MIZUHA</text>
+  <line x1="80" y1="314" x2="120" y2="314" stroke="#B4675E" stroke-width="0.8" opacity="0.9"/>
+  <text style="font-variant-numeric:lining-nums" x="100" y="332" font-family="'Cormorant Garamond','Garamond','Hoefler Text','Baskerville',serif" font-size="10.5" font-weight="400" fill="#A07D68" text-anchor="middle" letter-spacing="0" font-style="italic" >Moist Repair Serum</text>
+  <text style="font-variant-numeric:lining-nums" x="100" y="350" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-size="7.5" font-weight="400" fill="#A07D68" text-anchor="middle" letter-spacing="0" >モイストリペア セラム</text>
+  <text style="font-variant-numeric:lining-nums" x="100" y="368" font-family="'Cormorant Garamond','Garamond','Hoefler Text','Baskerville',serif" font-size="8" font-weight="400" fill="#A07D68" text-anchor="middle" letter-spacing="1" >30 mL</text>
+  <!-- ハイライト・反射 -->
+  <path d="M38 200 C36 260 36 360 40 414" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".75" filter="url(#hl)"/>
+  <path d="M164 206 C166 280 166 360 163 410" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none" opacity=".45"/>
+  <path d="M40 430 Q100 438 160 430" stroke="#fff" stroke-width="3" fill="none" opacity=".5" filter="url(#hl)"/>
+  <!-- ネックとカラー（リブ入りのマットブラウン） -->
+  <rect x="80" y="128" width="40" height="16" fill="url(#glassBlush)"/>
+  <rect x="64" y="70" width="72" height="62" rx="4" fill="url(#matteCocoa)"/>
+  <line x1="69" x2="69" y1="74" y2="128" stroke="#fff" stroke-width=".8" opacity=".09"/><line x1="75.2" x2="75.2" y1="74" y2="128" stroke="#fff" stroke-width=".8" opacity=".09"/><line x1="81.4" x2="81.4" y1="74" y2="128" stroke="#fff" stroke-width=".8" opacity=".09"/><line x1="87.6" x2="87.6" y1="74" y2="128" stroke="#fff" stroke-width=".8" opacity=".09"/><line x1="93.8" x2="93.8" y1="74" y2="128" stroke="#fff" stroke-width=".8" opacity=".09"/><line x1="100" x2="100" y1="74" y2="128" stroke="#fff" stroke-width=".8" opacity=".09"/><line x1="106.2" x2="106.2" y1="74" y2="128" stroke="#fff" stroke-width=".8" opacity=".09"/><line x1="112.4" x2="112.4" y1="74" y2="128" stroke="#fff" stroke-width=".8" opacity=".09"/><line x1="118.6" x2="118.6" y1="74" y2="128" stroke="#fff" stroke-width=".8" opacity=".09"/><line x1="124.80000000000001" x2="124.80000000000001" y1="74" y2="128" stroke="#fff" stroke-width=".8" opacity=".09"/><line x1="131" x2="131" y1="74" y2="128" stroke="#fff" stroke-width=".8" opacity=".09"/>
+  <rect x="64" y="124" width="72" height="8" fill="#000" opacity=".18"/>
+  <!-- ゴムのスポイト -->
+  <path d="M78 74 L78 34 Q78 2 100 2 Q122 2 122 34 L122 74 Z" fill="url(#matteCocoa)"/>
+  <path d="M86 18 Q88 8 96 6" stroke="#fff" stroke-width="2.5" fill="none" opacity=".25" stroke-linecap="round"/>
+</g></g>
+     <path d="M606 576 C612 586 615 592 615 597 A8 8 0 0 1 599 597 C599 592 601 586 606 576 Z" fill="#B4675E" opacity=".75"/>
+     <path d="M612 612 C616 619 618 623 618 626 A5.5 5.5 0 0 1 607 626 C607 623 609 619 612 612 Z" fill="#B4675E" opacity=".6"/>
+     
+<g transform="translate(590 672) scale(0.75)">
+  <path d="M-70 4 C-60 -18 -10 -22 30 -14 C70 -8 92 6 80 18 C66 32 10 26 -30 24 C-62 22 -78 18 -70 4 Z" fill="url(#swatchRose)" opacity=".85"/>
+  <path d="M-52 2 C-30 -10 20 -12 56 -2" stroke="#fff" stroke-width="3" fill="none" opacity=".7" stroke-linecap="round" filter="url(#hl)"/>
+  <circle cx="104" cy="10" r="9" fill="url(#swatchRose)"/><circle cx="101" cy="7" r="2.5" fill="#fff" opacity=".8"/>
+  <circle cx="126" cy="2" r="5" fill="url(#swatchRose)"/>
+</g>
+  <text style="font-variant-numeric:lining-nums" x="446" y="790" font-family="'Cormorant Garamond','Garamond','Hoefler Text','Baskerville',serif" font-size="104" font-weight="500" fill="#B4675E" text-anchor="start" letter-spacing="0" >2</text>
+  <text style="font-variant-numeric:lining-nums" x="516" y="768" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-size="27" font-weight="600" fill="#4A352C" text-anchor="start" letter-spacing="0" >1〜2滴を手のひらへ</text>
+  <text style="font-variant-numeric:lining-nums" x="518" y="812" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="21" font-weight="400" fill="#4A352C" text-anchor="start" letter-spacing="0" >スポイトで1〜2滴を</text><text style="font-variant-numeric:lining-nums" x="518" y="846" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="21" font-weight="400" fill="#4A352C" text-anchor="start" letter-spacing="0" >手のひらに取ります。</text>
+  
+  <path d="M800 710 L800 450 A160 160 0 0 1 1120 450 L1120 710 Z" fill="url(#archFill)" />
+  <rect x="800" y="640" width="320" height="70" fill="url(#table)"/>
+  <g transform="translate(960 470)" fill="none" stroke="#A07D68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <!-- 頬のうるおい（ぼかした灰桜） -->
+      <ellipse cx="-34" cy="38" rx="20" ry="13" fill="#EBD3CA" stroke="none" opacity=".9" filter="url(#hl)"/>
+      <ellipse cx="34" cy="38" rx="20" ry="13" fill="#EBD3CA" stroke="none" opacity=".9" filter="url(#hl)"/>
+      <!-- 輪郭・首・肩（一筆描き風） -->
+      <path d="M-58 -6 C-60 52 -30 96 0 98 C30 96 60 52 58 -6"/>
+      <path d="M-20 94 L-22 130 C-50 138 -88 146 -112 170 M20 94 L22 130 C50 138 88 146 112 170"/>
+      <!-- 髪：センター分けで肩へ流れる -->
+      <path d="M0 -78 C-46 -80 -70 -40 -66 10 C-64 60 -80 110 -100 150"/>
+      <path d="M0 -78 C46 -80 70 -40 66 10 C64 60 80 110 100 150"/>
+      <path d="M0 -78 C-6 -60 -26 -40 -58 -30 M0 -78 C6 -60 26 -40 58 -30" stroke-width="1.6"/>
+      <!-- 閉じた目・鼻・口元 -->
+      <path d="M-36 14 q11 8 22 0 M14 14 q11 8 22 0"/>
+      <path d="M-30 4 q11 -5 20 -2 M10 2 q11 -3 20 2" stroke-width="1.4" opacity=".7"/>
+      <path d="M2 24 q-5 20 4 24"/>
+      <path d="M-11 68 q11 7 22 0" stroke="#B4675E"/>
+      
+      <circle cx="-86" cy="-30" r="4" fill="#B4675E" stroke="none" opacity=".5"/>
+      <circle cx="90" cy="-10" r="3" fill="#B4675E" stroke="none" opacity=".4"/>
+    </g>
+  <text style="font-variant-numeric:lining-nums" x="806" y="790" font-family="'Cormorant Garamond','Garamond','Hoefler Text','Baskerville',serif" font-size="104" font-weight="500" fill="#B4675E" text-anchor="start" letter-spacing="0" >3</text>
+  <text style="font-variant-numeric:lining-nums" x="876" y="768" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-size="27" font-weight="600" fill="#4A352C" text-anchor="start" letter-spacing="0" >顔全体になじませる</text>
+  <text style="font-variant-numeric:lining-nums" x="878" y="812" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="21" font-weight="400" fill="#4A352C" text-anchor="start" letter-spacing="0" >顔全体にやさしく広げ、</text><text style="font-variant-numeric:lining-nums" x="878" y="846" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="21" font-weight="400" fill="#4A352C" text-anchor="start" letter-spacing="0" >手のひらで包み込むように</text><text style="font-variant-numeric:lining-nums" x="878" y="880" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="21" font-weight="400" fill="#4A352C" text-anchor="start" letter-spacing="0" >なじませます。</text>
+  <line x1="80" y1="990" x2="1120" y2="990" stroke="#A07D68" stroke-width="1" opacity="0.6"/>
+  <text style="font-variant-numeric:lining-nums" x="80" y="1046" font-family="'Cormorant Garamond','Garamond','Hoefler Text','Baskerville',serif" font-size="13" font-weight="400" fill="#B4675E" text-anchor="start" letter-spacing="3" font-style="italic" >Point</text>
+  <text style="font-variant-numeric:lining-nums" x="200" y="1048" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-size="30" font-weight="600" fill="#4A352C" text-anchor="start" letter-spacing="0" >乾燥が気になる目もと・口もとは、重ねづけを。</text>
+  <text style="font-variant-numeric:lining-nums" x="200" y="1096" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="22" font-weight="400" fill="#A07D68" text-anchor="start" letter-spacing="0" >1本で約1〜2ヶ月分（朝晩1〜2滴ずつ使用した場合）</text>
+  <line x1="80" y1="1136" x2="1120" y2="1136" stroke="#A07D68" stroke-width="1" opacity="0.6"/>
+  
+<rect width="1200" height="1200" filter="url(#grain)" opacity=".16" pointer-events="none"/>
+</svg>

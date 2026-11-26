@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="うるおいが続く三つの理由 インフォグラフィック">
+<title>うるおいが続く三つの理由 インフォグラフィック</title>
+
+<defs>
+  <linearGradient id="glassBlush" x1="0" x2="1">
+    <stop offset="0" stop-color="#d9b3a8"/><stop offset=".18" stop-color="#f3e2dc"/>
+    <stop offset=".34" stop-color="#fbf1ed"/><stop offset=".62" stop-color="#ecd3cb"/>
+    <stop offset="1" stop-color="#c99a8e"/>
+  </linearGradient>
+  <linearGradient id="liquidRose" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#e7bfb3" stop-opacity=".55"/><stop offset="1" stop-color="#c48577" stop-opacity=".8"/>
+  </linearGradient>
+  <linearGradient id="frostIvory" x1="0" x2="1">
+    <stop offset="0" stop-color="#ddd2c4"/><stop offset=".2" stop-color="#f6f1ea"/>
+    <stop offset=".38" stop-color="#fdfbf7"/><stop offset=".7" stop-color="#eee6db"/>
+    <stop offset="1" stop-color="#cfc1af"/>
+  </linearGradient>
+  <linearGradient id="matteCocoa" x1="0" x2="1">
+    <stop offset="0" stop-color="#3f2c24"/><stop offset=".3" stop-color="#6e5246"/>
+    <stop offset=".45" stop-color="#7d6052"/><stop offset="1" stop-color="#36261f"/>
+  </linearGradient>
+  <linearGradient id="matteRose" x1="0" x2="1">
+    <stop offset="0" stop-color="#8f4c44"/><stop offset=".3" stop-color="#bf7c72"/>
+    <stop offset=".46" stop-color="#c98a80"/><stop offset="1" stop-color="#7e4039"/>
+  </linearGradient>
+  <linearGradient id="roseTop" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0" stop-color="#d49a90"/><stop offset="1" stop-color="#b06a60"/>
+  </linearGradient>
+  <linearGradient id="ceramic" x1="0" x2="1">
+    <stop offset="0" stop-color="#ded3c5"/><stop offset=".22" stop-color="#f8f4ee"/>
+    <stop offset=".42" stop-color="#fffdfa"/><stop offset=".75" stop-color="#efe7dc"/>
+    <stop offset="1" stop-color="#cdbfad"/>
+  </linearGradient>
+  <linearGradient id="wall" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#f6efe4"/><stop offset="1" stop-color="#eee3d3"/>
+  </linearGradient>
+  <linearGradient id="table" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#e6d8c5"/><stop offset="1" stop-color="#f2e9dc"/>
+  </linearGradient>
+  <linearGradient id="archFill" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#f3eadc"/><stop offset="1" stop-color="#e9dcc9"/>
+  </linearGradient>
+  <linearGradient id="swatchRose" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0" stop-color="#f1d6cd"/><stop offset="1" stop-color="#d59c8f"/>
+  </linearGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+  <filter id="softer" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <filter id="hl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2"/></filter>
+  <!-- 紙の質感（ノイズ） -->
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 .29  0 0 0 0 .21  0 0 0 0 .17  0 0 0 .55 0"/>
+  </filter>
+</defs>
+
+  <rect width="1200" height="1200" fill="#FAF6EF"/>
+  <text style="font-variant-numeric:lining-nums" x="80" y="98" font-family="'Cormorant Garamond','Garamond','Hoefler Text','Baskerville',serif" font-size="13" font-weight="400" fill="#A07D68" text-anchor="start" letter-spacing="3" font-style="italic" >Feature  —  No. 01</text>
+  <text style="font-variant-numeric:lining-nums" x="76" y="186" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-size="60" font-weight="600" fill="#4A352C" text-anchor="start" letter-spacing="2" >うるおいが続く、</text>
+  <text style="font-variant-numeric:lining-nums" x="76" y="266" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-size="60" font-weight="600" fill="#4A352C" text-anchor="start" letter-spacing="2" >三つの理由。</text>
+  
+<g transform="translate(960 190) scale(1.6)">
+  <path d="M-70 4 C-60 -18 -10 -22 30 -14 C70 -8 92 6 80 18 C66 32 10 26 -30 24 C-62 22 -78 18 -70 4 Z" fill="url(#swatchRose)" opacity=".85"/>
+  <path d="M-52 2 C-30 -10 20 -12 56 -2" stroke="#fff" stroke-width="3" fill="none" opacity=".7" stroke-linecap="round" filter="url(#hl)"/>
+  <circle cx="104" cy="10" r="9" fill="url(#swatchRose)"/><circle cx="101" cy="7" r="2.5" fill="#fff" opacity=".8"/>
+  <circle cx="126" cy="2" r="5" fill="url(#swatchRose)"/>
+</g>
+  
+    <line x1="80" y1="330" x2="1120" y2="330" stroke="#A07D68" stroke-width="1" opacity="0.6"/>
+    <text style="font-variant-numeric:lining-nums" x="80" y="480" font-family="'Cormorant Garamond','Garamond','Hoefler Text','Baskerville',serif" font-size="120" font-weight="500" fill="#B4675E" text-anchor="start" letter-spacing="0" >01</text>
+    <text style="font-variant-numeric:lining-nums" x="270" y="422" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-weight="600" font-size="40" fill="#4A352C" letter-spacing="1">3種のヒアルロン酸<tspan font-size="0.45em" baseline-shift="super">※1</tspan>を配合</text>
+    <text style="font-variant-numeric:lining-nums" x="272" y="476" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="24" fill="#4A352C">分子サイズの異なる3種が、角層<tspan font-size="0.45em" baseline-shift="super">※3</tspan>のすみずみまで</text><text style="font-variant-numeric:lining-nums" x="272" y="514" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="24" fill="#4A352C">うるおいを届け、乾燥しにくい肌へ。</text>
+    <g transform="translate(1030 450)"><circle r="88" fill="#F1E8DA"/>
+    <g fill="none" stroke="#B4675E" stroke-width="2">
+      <path d="M-18 -46 C-6 -28 2 -18 2 -6 A20 20 0 0 1 -38 -6 C-38 -18 -30 -28 -18 -46 Z"/>
+      <path d="M22 -20 C30 -8 36 0 36 8 A14 14 0 0 1 8 8 C8 0 14 -8 22 -20 Z"/>
+      <path d="M-2 18 C4 26 8 32 8 37 A9 9 0 0 1 -10 37 C-10 32 -6 26 -2 18 Z"/>
+    </g></g>
+    <line x1="80" y1="570" x2="1120" y2="570" stroke="#A07D68" stroke-width="1" opacity="0.6"/>
+    <text style="font-variant-numeric:lining-nums" x="80" y="720" font-family="'Cormorant Garamond','Garamond','Hoefler Text','Baskerville',serif" font-size="120" font-weight="500" fill="#B4675E" text-anchor="start" letter-spacing="0" >02</text>
+    <text style="font-variant-numeric:lining-nums" x="270" y="662" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-weight="600" font-size="40" fill="#4A352C" letter-spacing="1">ヒト型セラミド<tspan font-size="0.45em" baseline-shift="super">※2</tspan>で守る</text>
+    <text style="font-variant-numeric:lining-nums" x="272" y="716" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="24" fill="#4A352C">肌本来のうるおいを守る力をサポートし、</text><text style="font-variant-numeric:lining-nums" x="272" y="754" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="24" fill="#4A352C">季節の変わり目もすこやかな肌に。</text>
+    <g transform="translate(1030 690)"><circle r="88" fill="#F1E8DA"/>
+    <g stroke-linecap="round">
+      <line x1="-44" x2="44" y1="-30" y2="-30" stroke="#A07D68" stroke-width="7" opacity="0.35"/><line x1="-44" x2="44" y1="-12" y2="-12" stroke="#A07D68" stroke-width="7" opacity="0.47"/><line x1="-44" x2="44" y1="6" y2="6" stroke="#A07D68" stroke-width="7" opacity="0.59"/><line x1="-44" x2="44" y1="24" y2="24" stroke="#A07D68" stroke-width="7" opacity="0.71"/>
+      <path d="M-40 -21 q10 -4 20 0 t20 0 t20 0 t20 0" fill="none" stroke="#B4675E" stroke-width="1.6"/><path d="M-40 -3 q10 -4 20 0 t20 0 t20 0 t20 0" fill="none" stroke="#B4675E" stroke-width="1.6"/><path d="M-40 15 q10 -4 20 0 t20 0 t20 0 t20 0" fill="none" stroke="#B4675E" stroke-width="1.6"/>
+    </g></g>
+    <line x1="80" y1="810" x2="1120" y2="810" stroke="#A07D68" stroke-width="1" opacity="0.6"/>
+    <text style="font-variant-numeric:lining-nums" x="80" y="960" font-family="'Cormorant Garamond','Garamond','Hoefler Text','Baskerville',serif" font-size="120" font-weight="500" fill="#B4675E" text-anchor="start" letter-spacing="0" >03</text>
+    <text style="font-variant-numeric:lining-nums" x="270" y="902" font-family="'Shippori Mincho','Noto Serif JP','Yu Mincho','YuMincho','Hiragino Mincho ProN',serif" font-weight="600" font-size="40" fill="#4A352C" letter-spacing="1">肌を想う、5つのフリー処方</text>
+    <text style="font-variant-numeric:lining-nums" x="272" y="956" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="24" fill="#4A352C">無香料・無着色・パラベン・アルコール・鉱物油</text><text style="font-variant-numeric:lining-nums" x="272" y="994" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="24" fill="#4A352C">フリー。敏感に傾きがちな肌にも<tspan font-size="0.45em" baseline-shift="super">※4</tspan>。</text>
+    <g transform="translate(1030 930)"><circle r="88" fill="#F1E8DA"/><g transform="translate(-4 20) rotate(-14) scale(0.52)" fill="none" stroke="#A07D68" stroke-width="2.5" stroke-linecap="round">
+    <path d="M0 -6 C2 30 8 70 18 120"/><path d="M0 -6 C-8 2 -40 -4 -46 -38 C-52 -74 -22 -94 0 -90 C22 -94 52 -74 46 -38 C40 -4 8 2 0 -6 Z"/><path d="M0 -6 L-34.6 -27.0 M0 -6 L-20.0 -42.4 M0 -6 L0.0 -48.0 M0 -6 L20.0 -42.4 M0 -6 L34.6 -27.0" opacity=".7"/>
+    <g fill="#A07D68" stroke="none" opacity=".35"><circle cx="-41.3" cy="-28.3" r="2.2"/><circle cx="-43.6" cy="-50.0" r="2.2"/><circle cx="-36.0" cy="-70.4" r="2.2"/><circle cx="-20.3" cy="-84.8" r="2.2"/><circle cx="0.0" cy="-90.0" r="2.2"/><circle cx="20.3" cy="-84.8" r="2.2"/><circle cx="36.0" cy="-70.4" r="2.2"/><circle cx="43.6" cy="-50.0" r="2.2"/><circle cx="41.3" cy="-28.3" r="2.2"/></g>
+  </g></g>
+  <line x1="80" y1="1050" x2="1120" y2="1050" stroke="#A07D68" stroke-width="1" opacity="0.6"/>
+  <text style="font-variant-numeric:lining-nums" x="80" y="1096" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="16" font-weight="400" fill="#A07D68" text-anchor="start" letter-spacing="0" >※1 ヒアルロン酸Na、加水分解ヒアルロン酸、アセチルヒアルロン酸Na（すべて保湿成分）　※2 セラミドNP、セラミドAP（保湿成分）</text>
+  <text style="font-variant-numeric:lining-nums" x="80" y="1126" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic','Meiryo',sans-serif" font-size="16" font-weight="400" fill="#A07D68" text-anchor="start" letter-spacing="0" >※3 角層まで　※4 すべての方に皮膚刺激やアレルギーが起きないというわけではありません。</text>
+  
+<rect width="1200" height="1200" filter="url(#grain)" opacity=".16" pointer-events="none"/>
+</svg>
